@@ -30,7 +30,6 @@ body {
     align-items: center;
     text-align: center;
 
-    /* BACKGROUND IMAGE */
     background: 
       linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.85)),
       url('https://i.postimg.cc/pXfmbdm8/image.png');
@@ -38,15 +37,11 @@ body {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-
-    position: relative;
 }
 
 .hero h1 {
     font-size: 4rem;
     font-weight: 800;
-    letter-spacing: 2px;
-    text-shadow: 0 0 20px rgba(0,0,0,0.8);
 }
 
 .hero p {
@@ -54,15 +49,14 @@ body {
     opacity: 0.85;
     font-size: 1.2rem;
     max-width: 650px;
-    text-shadow: 0 0 10px rgba(0,0,0,0.7);
 }
 
 .btn {
     margin-top: 25px;
     padding: 12px 24px;
-    border: none;
     border-radius: 10px;
     background: #4f7cff;
+    border: none;
     color: white;
     cursor: pointer;
     font-weight: 600;
@@ -71,7 +65,6 @@ body {
 
 .btn:hover {
     transform: scale(1.05);
-    background: #6a92ff;
 }
 
 /* SECTIONS */
@@ -108,6 +101,26 @@ iframe {
     margin-top: 20px;
 }
 
+/* DISCORD BUTTON (CLEAN + SMALL) */
+.discord-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 16px;
+    font-size: 0.85rem;
+    border-radius: 8px;
+    background: rgba(88, 101, 242, 0.15);
+    border: 1px solid rgba(88, 101, 242, 0.4);
+    color: #aab3ff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.discord-btn:hover {
+    background: rgba(88, 101, 242, 0.3);
+    color: white;
+    transform: scale(1.05);
+}
+
 /* FOOTER */
 footer {
     text-align: center;
@@ -123,7 +136,7 @@ footer {
 <!-- HERO -->
 <div class="hero">
     <h1>Dale & Dawson Stationery Supplies</h1>
-    <p>In an office of deception, Managers enforce order, Specialists complete tasks, and Slackers hide in plain sight.</p>
+    <p>An office deception game where Managers, Specialists, and Slackers clash in a battle of productivity and chaos.</p>
     <button class="btn" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
         Explore Game
     </button>
@@ -133,7 +146,8 @@ footer {
 <section id="about">
     <h2>About the Game</h2>
     <div class="card">
-        In <b>Dale & Dawson Stationery Supplies</b>, players take on hidden roles in a chaotic office environment where deception and observation decide who wins.
+        In <b>Dale & Dawson Stationery Supplies</b>, play as a Manager, Specialist, or Slacker in an office setting. 
+        Slackers must blend in while Managers attempt to uncover them.
     </div>
 </section>
 
@@ -144,17 +158,17 @@ footer {
 
         <div class="card">
             <h3>🧑‍💼 Manager</h3>
-            <p>The authority figure. Maintains order and eliminates Slackers.</p>
+            <p>Ensures productivity and eliminates Slackers hiding in the office.</p>
         </div>
 
         <div class="card">
             <h3>📊 Specialists</h3>
-            <p>The workers. Complete tasks and keep the office running smoothly.</p>
+            <p>Complete tasks and keep the company running efficiently.</p>
         </div>
 
         <div class="card">
             <h3>🕶️ Slackers</h3>
-            <p>Blend in, act busy, and avoid getting caught while doing nothing… or chaos.</p>
+            <p>Avoid detection while doing anything but working.</p>
         </div>
 
     </div>
@@ -164,12 +178,7 @@ footer {
 <section>
     <h2>How to Play</h2>
     <div class="card">
-        <iframe src="https://www.youtube.com/embed/tVvmM8Spkxw"
-        title="How to Play"
-        frameborder="0"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        allowfullscreen>
-        </iframe>
+        <iframe src="https://www.youtube.com/embed/tVvmM8Spkxw" allowfullscreen></iframe>
     </div>
 </section>
 
@@ -177,21 +186,10 @@ footer {
 <section>
     <h2>FAQ</h2>
 
-    <div class="card">
-        <b>Where can I find the game?</b><br>Steam
-    </div>
-
-    <div class="card">
-        <b>How many players?</b><br>4 to 21 players depending on map
-    </div>
-
-    <div class="card">
-        <b>Price?</b><br>€7.79 (regional pricing applies)
-    </div>
-
-    <div class="card">
-        <b>How do I report bugs?</b><br>Use Discord ticket system
-    </div>
+    <div class="card"><b>Where can I find the game?</b><br>Steam</div>
+    <div class="card"><b>How many players?</b><br>4–21 players</div>
+    <div class="card"><b>Price?</b><br>€7.79</div>
+    <div class="card"><b>Bug reports?</b><br>Use Discord tickets</div>
 
 </section>
 
@@ -202,22 +200,28 @@ footer {
 
         <div class="card">
             <h3>Minimum</h3>
-            OS: Windows 10<br>
-            CPU: Intel i5-6400<br>
-            RAM: 4 GB<br>
-            GPU: GTX 960<br>
-            Storage: 2 GB
+            Windows 10<br>i5-6400<br>4GB RAM<br>GTX 960<br>2GB Storage
         </div>
 
         <div class="card">
             <h3>Recommended</h3>
-            OS: Windows 11<br>
-            CPU: Intel i7-7700K<br>
-            RAM: 4 GB<br>
-            GPU: GTX 1080 Ti<br>
-            Storage: 2 GB
+            Windows 11<br>i7-7700K<br>4GB RAM<br>GTX 1080Ti<br>2GB Storage
         </div>
 
+    </div>
+</section>
+
+<!-- DISCORD -->
+<section>
+    <h2>Community</h2>
+    <div class="card">
+        Join the official Discord community for updates, support, and discussions.
+
+        <br>
+
+        <a href="https://discord.gg/wmZtJwcMh" target="_blank" class="discord-btn">
+            Official Discord
+        </a>
     </div>
 </section>
 
